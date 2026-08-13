@@ -1,0 +1,29 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Flask
+instance/
+.webassets-cache
+
+# Uploaded / generated files
+uploads/*
+!uploads/.gitkeep
+generated_images/*
+!generated_images/.gitkeep
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
